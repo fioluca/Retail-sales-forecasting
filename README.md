@@ -12,19 +12,28 @@ The structure followed is that of data analysis projects, ranging from data unde
 - Compare the two models and find the one that best fits the weekend sales forecast
 
 ## Project Structure
-sales-forecasting/
+
+```text
+Retail-sales-forecasting/
 │
 ├── Data/
 ├── Data_cleaned/
 ├── Data_processed/
 │
-├── 01_Data_understanding.ipynb
-├── 02_Data_cleaning.ipynb
-├── 03_exploratory_data_analysis.ipynb
-├── 04_Features_engineering.ipynb
-├── 05_Model_development_and_evaluation.ipynb
+├── Images/
+│   ├── Real vs Predicted sales.png
+│   ├── Scatter Plots.png
+│   └── Weekly Sales over time.png
+│
+├── Notebooks/
+│   ├── 01_Data_understanding.ipynb
+│   ├── 02_Data_cleaning.ipynb
+│   ├── 03_exploratory_data_analysis.ipynb
+│   ├── 04_Features_engineering.ipynb
+│   └── 05_Model_development_and_evaluation.ipynb
 │
 └── README.md
+```
 
 ## Methodology
 the project follows these steps:
@@ -63,3 +72,9 @@ The Decision Tree Regressor provided more accurate predictions and performed bet
 In the first graph below you can see the comparison between the sales predicted by the two models and the real ones. The model that best fits the real sales line is the decision tree 
 In the scatter plot we see its points closest to the diagonal and therefore synonymous with a more accurate prediction 
 The third graph shows the seasonality of sales 
+
+![Real vs Predicted Sales](Images/Real%20vs%20Predicted%20sales.png)
+
+![Scatter Plots](Images/Scatter%20Plots.png)
+
+![Weekly Sales over time](Images/Weekly%20Sales%20over%20time.png)
