@@ -43,4 +43,23 @@ the project follows these steps:
 - Seaborn
 - Scikit-learn
 
-## 
+## Installation
+- git clone https://github.com/fioluca/Retail-sales-forecasting.git
+- cd Retail-sales-forecasting
+- pip install -r requirements.txt
+- jupyter notebook
+
+## Results
+The two created linear regression and decision tree models were evaluated using three metrics: mean absolute error (MAE), root mean square error (RMSE), and R² score.
+The Decision Tree Regressor achieved the best performance between the two models.
+
+Compared to linear regression, it has:
+
+Lower MAE (2,561.37 versus 8,032.87).
+RMSE lower (6,372.15 versus 12,161.65).
+Highest R² score (0.9158 vs. 0.6932).
+The Decision Tree Regressor provided more accurate predictions and performed better than Linear Regression on this dataset.
+
+In the first graph below you can see the comparison between the sales predicted by the two models and the real ones. The model that best fits the real sales line is the decision tree 
+In the scatter plot we see its points closest to the diagonal and therefore synonymous with a more accurate prediction 
+The third graph shows the seasonality of sales 
