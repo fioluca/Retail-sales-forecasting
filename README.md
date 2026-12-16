@@ -1,1 +1,35 @@
 # Retail-sales-forecasting
+## Overview
+This project focuses on sales forecasting using Walmart's historical sales data. 
+The main goal is to develop machine learning models capable of predicting the Weekly Sales variable and compare which of the two studied is best at predicting values.
+The structure followed is that of data analysis projects, ranging from data understanding/cleaning to model evaluation
+
+## Objectives
+- Moving from raw data to data that can be used by machine learning models through analysis and cleaning
+- Analyze the variables present in the datasets
+- Understand if there are correlations between the variables and the weekly sales
+- Develop two machine learning models: Linear regression and decision tree
+- Compare the two models and find the one that best fits the weekend sales forecast
+
+## Project Structure
+sales-forecasting/
+│
+├── Data/
+├── Data_cleaned/
+├── Data_processed/
+│
+├── 01_Data_understanding.ipynb
+├── 02_Data_cleaning.ipynb
+├── 03_exploratory_data_analysis.ipynb
+├── 04_Features_engineering.ipynb
+├── 05_Model_development_and_evaluation.ipynb
+│
+└── README.md
+
+## Methodology
+the project follows these steps:
+1) Data understanding: first exploration of datasets
+2) Data cleaning: analysis and replacement of missing values, duplicate search, data sorting, outlier analysis,
+3) Exploratory data analysis: distribution of weekly sales, search for seasonality in sales, correlation analysis between sales and some independent variables
+4) Features engineering: categorical variables encoding, target and features separation, creation of training and test variables
+5) Model development and evaluation: 
