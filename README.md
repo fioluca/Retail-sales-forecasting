@@ -32,4 +32,15 @@ the project follows these steps:
 2) Data cleaning: analysis and replacement of missing values, duplicate search, data sorting, outlier analysis,
 3) Exploratory data analysis: distribution of weekly sales, search for seasonality in sales, correlation analysis between sales and some independent variables
 4) Features engineering: categorical variables encoding, target and features separation, creation of training and test variables
-5) Model development and evaluation: 
+5) Model development and evaluation: Development of two models: linear regression and decision tree, evaluation of the model and identification of which fits best, comparison graphs
+
+## Technologies & libraries
+- Python
+- jupyter notebook
+- Pandas
+- Numpy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## 
