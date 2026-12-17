@@ -78,3 +78,9 @@ The third graph shows the seasonality of sales
 ![Scatter Plots](Images/Scatter%20Plots.png)
 
 ![Weekly Sales over time](Images/Weekly%20Sales%20over%20time.png)
+
+## Notes on Data
+X_train and X_test files were not loaded due to size 
+
+## Author
+Luca Fioraso
